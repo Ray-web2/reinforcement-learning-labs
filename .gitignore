@@ -21,3 +21,6 @@ events.out.tfevents.*
 *.avi
 *.exe
 Final/vendor/final_project_env/
+
+# Selected evaluation videos shown in README
+!/media/*.mp4

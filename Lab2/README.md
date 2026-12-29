@@ -1,5 +1,7 @@
 # Lab 2 — Atari Ms. Pac-Man / DQN
 
+遊戲是 **Ms. Pac-Man**，目標是吃豆子得分並避開鬼。使用 CNN 擷取畫面特徵，搭配 DQN、Double DQN、Dueling 網路與經驗回放學習動作。
+
 `src/main.py` 的 config 控制訓練、測試與參數；`dqn_agent_atari.py` 實作更新，`models/atari_model.py` 定義網路。包含 DQN、Double DQN、Dueling 設定與平行環境配置。
 
 在相容的 Python / PyTorch / Atari 環境中執行：

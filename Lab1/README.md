@@ -1,5 +1,7 @@
 # Lab 1 — 2048 / Temporal Difference Learning
 
+遊戲是在 4×4 棋盤上合併相同數字的 **2048**。透過 TD learning 學習棋盤價值，並比較 state 與 afterstate 兩種表示方式。
+
 `td_state.cpp` 與 `td_afterstate.cpp` 分別實作 state 與 afterstate 的 TD 學習，報告位於同目錄 PDF。
 
 可在具有 C++ 編譯器的環境中分別編譯：

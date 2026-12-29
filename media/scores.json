@@ -1,0 +1,108 @@
+{
+  "selection": "Highest-scoring saved videos found with matching local evaluation records; selected single episodes, not average performance.",
+  "records": [
+    {
+      "task": "Lab3",
+      "score": 2345.0,
+      "seed": 10042,
+      "video": "lab3_enduro_2345.mp4",
+      "sha256": "6382561e9611a4d62b6737beb264c7c557c11b5d3e77b9c52e8a21c5dedd44d5",
+      "source_video_sha256": "6382561e9611a4d62b6737beb264c7c557c11b5d3e77b9c52e8a21c5dedd44d5",
+      "playback_note": "Original saved video, unchanged.",
+      "evidence": {
+        "mean_reward": 2345.0,
+        "episodes": [
+          {
+            "episode": 1,
+            "seed": 10042,
+            "reward": 2345.0,
+            "steps": 26994
+          }
+        ],
+        "training_steps": 83803759,
+        "checkpoint": "step_83803759_seed_10042_score_2345.pth"
+      }
+    },
+    {
+      "task": "Lab4",
+      "score": 933.9,
+      "seed": 8943,
+      "video": "lab4_carracing_933_9.mp4",
+      "sha256": "f45db46de16416e8aee2d493cbe2b397d6e73a9f82c3ac86403c10a0381160a4",
+      "source_video_sha256": "f45db46de16416e8aee2d493cbe2b397d6e73a9f82c3ac86403c10a0381160a4",
+      "playback_note": "Original saved video, unchanged.",
+      "evidence": {
+        "mean": 824.7247018813235,
+        "episodes": [
+          {
+            "seed": 3128,
+            "reward": 896.3636363636176,
+            "length": 1000
+          },
+          {
+            "seed": 6727,
+            "reward": 824.9249249249052,
+            "length": 1000
+          },
+          {
+            "seed": 8943,
+            "reward": 933.8999999999942,
+            "length": 661
+          },
+          {
+            "seed": 7021,
+            "reward": 677.0491803278526,
+            "length": 1000
+          },
+          {
+            "seed": 2512,
+            "reward": 791.385767790248,
+            "length": 1000
+          }
+        ]
+      }
+    },
+    {
+      "task": "Final Circle",
+      "score": 1.537,
+      "seed": null,
+      "video": "final_circle_1_5370.mp4",
+      "sha256": "a30cc8012041e83ba1be2b9d5064ab875b6d8739fefee3d9564516311af89989",
+      "source_video_sha256": "e200a594147f5e3161f7431a2a17d64c99d2958b53937eaf87fbed0682294e8c",
+      "playback_note": "Original frames retimed 3x to approximately 25 simulated seconds; encoded H.264.",
+      "evidence": {
+        "score_formula": "lap + progress - 1",
+        "lap": 2,
+        "progress_displayed": 0.537,
+        "env_time": 25.02,
+        "final_server_lines": [
+          ">>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Step: 1250 Lap: 2, Progress: 0.537, EnvTime: 25.020 AccTime: 13.033 Collision: 0 CollisionPenalties: ",
+          "Video saved to results/315552041_20261215-140429_env25.020_acc13s_score1.5370.mp4!"
+        ]
+      }
+    },
+    {
+      "task": "Final Austria",
+      "score": 3.1718,
+      "seed": null,
+      "video": "final_austria_3_1718.mp4",
+      "sha256": "0ad8c60403290c65317a1072d935b0b1c2c56430778f9ed73ea8c1b158e8b80c",
+      "source_video_sha256": "0ad8c60403290c65317a1072d935b0b1c2c56430778f9ed73ea8c1b158e8b80c",
+      "playback_note": "Original saved video, unchanged.",
+      "evidence": {
+        "track": "austria",
+        "model_sha256": "88cc9085fe1bb25e2ea1fc0fc1927ebe7fdb8da613075fae7bb06c65ce9a260b",
+        "final_server_line": ">>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Step: 5000 Lap: 4, Progress: 0.172, EnvTime: 100.020 AccTime: 53.669 Collision: 0 CollisionPenalties: ",
+        "score": 3.1718,
+        "env_time": 100.02,
+        "model_accumulated_seconds": 53.669,
+        "time_limit_exceeded": false,
+        "collision_seen": false,
+        "video": "final_austria_3_1718.mp4",
+        "protocol": "Unmodified newest TA server.py CLI, fixed default start, supplied default noise; one episode per map, no seed selection",
+        "video_frames": 3000,
+        "video_duration": 100.0
+      }
+    }
+  ]
+}

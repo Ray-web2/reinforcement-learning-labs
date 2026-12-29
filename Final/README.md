@@ -1,5 +1,9 @@
 # Final — Racing Reinforcement Learning
 
+遊戲是在時間限制內完成盡可能多的賽道路程並避免撞牆。主要 Demo 使用 CNN + 連續動作 PPO，從影像預測馬達與轉向；多賽道 SAC、教師／學生方法為後續實驗。
+
+目前可核對紀錄的最高分單場影片：[Circle — 1.5370](../media/final_circle_1_5370.mp4)、[Austria — 3.1718](../media/final_austria_3_1718.mp4)。分數採 `lap + progress - 1`，並非平均表現。
+
 ## 程式與方法
 
 | 檔案 | 用途 |
