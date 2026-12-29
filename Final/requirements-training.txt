@@ -1,0 +1,4 @@
+-r vendor/final_project_env/requirements.txt
+stable-baselines3==2.3.2
+torch==2.5.1
+tensorboard==2.17.1

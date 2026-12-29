@@ -1,0 +1,14 @@
+{
+  "server_sha256": "6867481b580f0110f1236a2ead4fa6cdc49b67743698fc0c8dfbe11e09c01dd4",
+  "protocol": "Unmodified newest TA server.py CLI, fixed default start, supplied default noise; one episode per map, no seed selection",
+  "models": {
+    "circle": {
+      "source": "demo_models/continuous_full_motor/circle.zip",
+      "sha256": "02574bcc7114e0fe0bcdcbdc1f57ee9ff030b0f2549bf3d728c24c827e865265"
+    },
+    "austria": {
+      "source": "demo_models/continuous_full_motor/austria.zip",
+      "sha256": "88cc9085fe1bb25e2ea1fc0fc1927ebe7fdb8da613075fae7bb06c65ce9a260b"
+    }
+  }
+}
