@@ -20,18 +20,20 @@
 | Lab 4 | **CarRacing**：控制方向、油門與煞車，沿隨機賽道前進。 | 用 TD3 學習連續控制，透過雙 Q 網路、延遲策略更新及目標動作平滑改善訓練。 |
 | Final | **Racecar**：在 Circle、Austria 等賽道中，於時間限制內盡量前進並避免撞牆。 | 主要 Demo 使用 CNN + 連續動作 PPO；另實驗多賽道 SAC 與教師／學生模仿學習。 |
 
-## 最高分錄影
+## 模型示範與高分錄影
 
-以下為目前找到且能對應評分紀錄的最高分**單場錄影**，不是平均分數。點選連結可開啟影片檔；若 GitHub 未提供播放介面，可下載觀看。
+Lab 1、2 使用比較後選出的最佳候選模型重新錄製；其餘為目前可核對紀錄的高分影片。表格列的是**展示單場分數**，不是平均分數。點選連結可開啟影片檔；若 GitHub 未提供播放介面，可下載觀看。
 
 | 作業／賽道 | 單場分數 | 影片 |
 | --- | ---: | --- |
+| Lab 1 — 2048 | 120648（最大方塊 8192） | [觀看 TD-afterstate 影片（約 6 分鐘）](media/lab1_2048_120648.mp4) |
+| Lab 2 — Ms. Pac-Man | 7630 | [觀看 DQN 影片（約 79 秒）](media/lab2_mspacman_7630.mp4) |
 | Lab 3 — Enduro | 2345 | [觀看完整影片（約 30 分鐘）](media/lab3_enduro_2345.mp4) |
 | Lab 4 — CarRacing | 933.9 | [觀看影片（約 13 秒）](media/lab4_carracing_933_9.mp4) |
 | Final — Circle | 1.5370 | [觀看影片（約 25 秒）](media/final_circle_1_5370.mp4) |
 | Final — Austria | 3.1718 | [觀看影片（約 100 秒）](media/final_austria_3_1718.mp4) |
 
-Lab 1、2 尚未找到可附上的個人遊戲錄影。Final 分數為 `lap + progress - 1`，不是百分制；影片中的全圖為觀看用畫面，Demo 模型仍以觀測影像決策。Circle 錄影已調整播放速度以對齊約 25 秒的環境時間。成績依據及影片雜湊保存在 [scores.json](media/scores.json)。
+Lab 1 比較六份權重各 200 局後，選取平均 44,315.26 分的 TD-afterstate 模型，展示其最高分一局；畫面由實際棋盤軌跡呈現，每秒 12 步。Lab 2 選用歷史驗證平均最高的 DQN 權重，再錄五場、展示其中最高分。選模及本次成績見 [Lab 1](media/lab1_model_comparison.json)、[Lab 2](media/lab2_recording_results.json)。Final 分數為 `lap + progress - 1`，不是百分制；影片中的全圖為觀看用畫面，Demo 模型仍以觀測影像決策。Circle 錄影已調整播放速度以對齊約 25 秒的環境時間。成績依據及影片雜湊保存在 [scores.json](media/scores.json)。
 
 各作業使用獨立環境，請查看各目錄的 README。這是作業與研究程式的整理備份，並非所有實驗共用單一安裝環境。
 

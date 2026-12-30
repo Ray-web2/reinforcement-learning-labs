@@ -1,0 +1,126 @@
+{
+  "algorithm": "dqn",
+  "checkpoint_sha256": "cc90fc8d0220bdb569ed431a38294c2b4e1fc99203b2965c6fa9b31222d97fb5",
+  "epsilon": 0.01,
+  "env": "ALE/MsPacman-v5",
+  "episodes": [
+    {
+      "seed": 20000,
+      "score": 5350.0,
+      "steps": 775,
+      "terminated": true,
+      "truncated": false,
+      "video": "seed_20000.mp4"
+    },
+    {
+      "seed": 20001,
+      "score": 7630.0,
+      "steps": 1183,
+      "terminated": true,
+      "truncated": false,
+      "video": "seed_20001.mp4"
+    },
+    {
+      "seed": 20002,
+      "score": 4990.0,
+      "steps": 1073,
+      "terminated": true,
+      "truncated": false,
+      "video": "seed_20002.mp4"
+    },
+    {
+      "seed": 20003,
+      "score": 5240.0,
+      "steps": 672,
+      "terminated": true,
+      "truncated": false,
+      "video": "seed_20003.mp4"
+    },
+    {
+      "seed": 20004,
+      "score": 2730.0,
+      "steps": 853,
+      "terminated": true,
+      "truncated": false,
+      "video": "seed_20004.mp4"
+    }
+  ],
+  "weights_unchanged": true,
+  "fps": 15,
+  "selection_rule": "Highest saved validation mean among completed 20M-step Ms. Pac-Man experiment best checkpoints; five new independent-seed recordings, showing the highest of those five.",
+  "historical_comparison": [
+    {
+      "model": "mspacman_ddqn",
+      "checkpoint_sha256": "73719d85297b6df1a8b4477ab986ab5bc196eae3a9f5eeb27f36e374bc5a5ce4",
+      "validation": {
+        "step": 18200000,
+        "mean": 5838.0,
+        "rewards": [
+          5650.0,
+          4000.0,
+          8250.0,
+          4510.0,
+          6780.0
+        ],
+        "epsilon": 0.01
+      }
+    },
+    {
+      "model": "mspacman_dqn",
+      "checkpoint_sha256": "cc90fc8d0220bdb569ed431a38294c2b4e1fc99203b2965c6fa9b31222d97fb5",
+      "validation": {
+        "step": 12800000,
+        "mean": 6090.0,
+        "rewards": [
+          4510.0,
+          6850.0,
+          7250.0,
+          4740.0,
+          7100.0
+        ],
+        "epsilon": 0.01
+      }
+    },
+    {
+      "model": "mspacman_dueling",
+      "checkpoint_sha256": "81db842bbf3ff5f174e11d3c804a8a25053e1de162d8867f46b02924196f1376",
+      "validation": {
+        "step": 19900000,
+        "mean": 5062.0,
+        "rewards": [
+          5560.0,
+          3990.0,
+          7130.0,
+          4520.0,
+          4110.0
+        ],
+        "epsilon": 0.01
+      }
+    },
+    {
+      "model": "mspacman_parallel",
+      "checkpoint_sha256": "8d7233992c5e9a99f9841812521c5c5b3cc5f7e8226d4633c908bd62f3aff159",
+      "validation": {
+        "step": 19600000,
+        "mean": 5384.0,
+        "rewards": [
+          5930.0,
+          7040.0,
+          4610.0,
+          4220.0,
+          5120.0
+        ],
+        "epsilon": 0.01
+      }
+    }
+  ],
+  "selected_video": "lab2_mspacman_7630.mp4",
+  "selected_episode": {
+    "seed": 20001,
+    "score": 7630.0,
+    "steps": 1183,
+    "terminated": true,
+    "truncated": false,
+    "video": "seed_20001.mp4"
+  }
+}

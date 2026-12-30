@@ -1,6 +1,33 @@
 {
-  "selection": "Highest-scoring saved videos found with matching local evaluation records; selected single episodes, not average performance.",
+  "selection": "Lab1/2: best candidate models selected using documented comparisons, highest episode of the recording batch shown. Other videos: highest saved episodes found with matching records. Single-episode scores, not averages.",
   "records": [
+    {
+      "task": "Lab1",
+      "score": 120648,
+      "max_tile": 8192,
+      "seed": 2181,
+      "video": "lab1_2048_120648.mp4",
+      "model": "TD-afterstate",
+      "checkpoint_sha256": "6a14927f42d307ff6c26c31158ffd685d69c53618c0f1c1aca44cac1a9e4c187",
+      "selection_mean": 44315.26,
+      "selection_episodes": 200,
+      "evidence": "lab1_model_comparison.json",
+      "trajectory": "lab1_best_trace.jsonl",
+      "playback_note": "Every actual board state rendered at 12 moves/s; frozen trained policy; no training.",
+      "sha256": "c208a9e5d71638b86ee1a57044c3e88b759f8052d1cc34c9c37be4fa21beb8f1"
+    },
+    {
+      "task": "Lab2",
+      "score": 7630,
+      "seed": 20001,
+      "video": "lab2_mspacman_7630.mp4",
+      "model": "DQN",
+      "checkpoint_sha256": "cc90fc8d0220bdb569ed431a38294c2b4e1fc99203b2965c6fa9b31222d97fb5",
+      "epsilon": 0.01,
+      "evidence": "lab2_recording_results.json",
+      "playback_note": "Complete episode recorded at 15 fps (4 Atari frames per decision), no audio.",
+      "sha256": "d21e81d5eae254952a7aa05552bb6de7bcb0ba6ceda8ee13a2e9d68457ba8a51"
+    },
     {
       "task": "Lab3",
       "score": 2345.0,

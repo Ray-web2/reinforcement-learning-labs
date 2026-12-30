@@ -1,0 +1,7290 @@
+{
+  "selection_rule": "Highest mean score across the same 200 seeds (2027 through 2226), among six available trained snapshots. Recording is the highest-scoring episode of the selected model.",
+  "selected_model": "download_afterstate",
+  "models": [
+    {
+      "label": "original_afterstate",
+      "method": "afterstate",
+      "sha256": "4a279402a51530e175bac8d0d12d953bf720e1c957074a2b32f96ff31c155f74",
+      "mean_score": 42861.68,
+      "episodes": [
+        {
+          "seed": 2027,
+          "score": 34076,
+          "steps": 1522,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2028,
+          "score": 78676,
+          "steps": 3188,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2029,
+          "score": 72916,
+          "steps": 2908,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2030,
+          "score": 31840,
+          "steps": 1428,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2031,
+          "score": 19492,
+          "steps": 1012,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2032,
+          "score": 77664,
+          "steps": 3143,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2033,
+          "score": 40680,
+          "steps": 1819,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2034,
+          "score": 73012,
+          "steps": 2904,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2035,
+          "score": 30176,
+          "steps": 1398,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2036,
+          "score": 41820,
+          "steps": 1890,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2037,
+          "score": 14560,
+          "steps": 756,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2038,
+          "score": 9672,
+          "steps": 547,
+          "max_tile": 512
+        },
+        {
+          "seed": 2039,
+          "score": 24820,
+          "steps": 1117,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2040,
+          "score": 29600,
+          "steps": 1288,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2041,
+          "score": 25640,
+          "steps": 1172,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2042,
+          "score": 58572,
+          "steps": 2359,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2043,
+          "score": 34384,
+          "steps": 1552,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2044,
+          "score": 35024,
+          "steps": 1588,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2045,
+          "score": 27268,
+          "steps": 1244,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2046,
+          "score": 33484,
+          "steps": 1518,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2047,
+          "score": 66104,
+          "steps": 2609,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2048,
+          "score": 47800,
+          "steps": 1878,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2049,
+          "score": 38540,
+          "steps": 1756,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2050,
+          "score": 43460,
+          "steps": 1947,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2051,
+          "score": 3840,
+          "steps": 272,
+          "max_tile": 256
+        },
+        {
+          "seed": 2052,
+          "score": 59096,
+          "steps": 2401,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2053,
+          "score": 35208,
+          "steps": 1601,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2054,
+          "score": 57996,
+          "steps": 2334,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2055,
+          "score": 43128,
+          "steps": 1945,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2056,
+          "score": 35920,
+          "steps": 1651,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2057,
+          "score": 59400,
+          "steps": 2416,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2058,
+          "score": 6752,
+          "steps": 414,
+          "max_tile": 512
+        },
+        {
+          "seed": 2059,
+          "score": 34332,
+          "steps": 1540,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2060,
+          "score": 18000,
+          "steps": 963,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2061,
+          "score": 59012,
+          "steps": 2399,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2062,
+          "score": 34036,
+          "steps": 1546,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2063,
+          "score": 12756,
+          "steps": 653,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2064,
+          "score": 78600,
+          "steps": 3185,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2065,
+          "score": 34248,
+          "steps": 1553,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2066,
+          "score": 33192,
+          "steps": 1513,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2067,
+          "score": 50308,
+          "steps": 2015,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2068,
+          "score": 60356,
+          "steps": 2480,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2069,
+          "score": 70240,
+          "steps": 2793,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2070,
+          "score": 24244,
+          "steps": 1097,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2071,
+          "score": 25960,
+          "steps": 1178,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2072,
+          "score": 60776,
+          "steps": 2469,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2073,
+          "score": 43764,
+          "steps": 1975,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2074,
+          "score": 35128,
+          "steps": 1603,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2075,
+          "score": 14616,
+          "steps": 754,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2076,
+          "score": 24000,
+          "steps": 1049,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2077,
+          "score": 54892,
+          "steps": 2183,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2078,
+          "score": 16344,
+          "steps": 860,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2079,
+          "score": 50988,
+          "steps": 1984,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2080,
+          "score": 28040,
+          "steps": 1314,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2081,
+          "score": 24836,
+          "steps": 1121,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2082,
+          "score": 66136,
+          "steps": 2706,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2083,
+          "score": 50000,
+          "steps": 1968,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2084,
+          "score": 16004,
+          "steps": 829,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2085,
+          "score": 74844,
+          "steps": 2988,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2086,
+          "score": 85032,
+          "steps": 3459,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2087,
+          "score": 16512,
+          "steps": 874,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2088,
+          "score": 54208,
+          "steps": 2199,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2089,
+          "score": 8404,
+          "steps": 502,
+          "max_tile": 512
+        },
+        {
+          "seed": 2090,
+          "score": 18396,
+          "steps": 948,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2091,
+          "score": 75824,
+          "steps": 3032,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2092,
+          "score": 17000,
+          "steps": 867,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2093,
+          "score": 69220,
+          "steps": 2752,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2094,
+          "score": 16168,
+          "steps": 842,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2095,
+          "score": 57976,
+          "steps": 2330,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2096,
+          "score": 50080,
+          "steps": 1977,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2097,
+          "score": 35192,
+          "steps": 1614,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2098,
+          "score": 9172,
+          "steps": 560,
+          "max_tile": 512
+        },
+        {
+          "seed": 2099,
+          "score": 13344,
+          "steps": 709,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2100,
+          "score": 26620,
+          "steps": 1221,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2101,
+          "score": 15552,
+          "steps": 800,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2102,
+          "score": 34068,
+          "steps": 1537,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2103,
+          "score": 19144,
+          "steps": 979,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2104,
+          "score": 68492,
+          "steps": 2718,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2105,
+          "score": 17468,
+          "steps": 913,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2106,
+          "score": 33292,
+          "steps": 1474,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2107,
+          "score": 76460,
+          "steps": 3046,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2108,
+          "score": 53188,
+          "steps": 2083,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2109,
+          "score": 35748,
+          "steps": 1636,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2110,
+          "score": 35452,
+          "steps": 1593,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2111,
+          "score": 57008,
+          "steps": 2270,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2112,
+          "score": 47380,
+          "steps": 1845,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2113,
+          "score": 39664,
+          "steps": 1757,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2114,
+          "score": 7468,
+          "steps": 456,
+          "max_tile": 512
+        },
+        {
+          "seed": 2115,
+          "score": 52064,
+          "steps": 2120,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2116,
+          "score": 77484,
+          "steps": 3131,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2117,
+          "score": 8636,
+          "steps": 511,
+          "max_tile": 512
+        },
+        {
+          "seed": 2118,
+          "score": 69424,
+          "steps": 2748,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2119,
+          "score": 60200,
+          "steps": 2437,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2120,
+          "score": 55088,
+          "steps": 2235,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2121,
+          "score": 70660,
+          "steps": 2813,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2122,
+          "score": 17964,
+          "steps": 900,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2123,
+          "score": 64144,
+          "steps": 2607,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2124,
+          "score": 34212,
+          "steps": 1503,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2125,
+          "score": 63624,
+          "steps": 2594,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2126,
+          "score": 77704,
+          "steps": 3149,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2127,
+          "score": 39836,
+          "steps": 1763,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2128,
+          "score": 69368,
+          "steps": 2751,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2129,
+          "score": 26488,
+          "steps": 1211,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2130,
+          "score": 34304,
+          "steps": 1535,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2131,
+          "score": 69720,
+          "steps": 2896,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2132,
+          "score": 51108,
+          "steps": 2061,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2133,
+          "score": 67548,
+          "steps": 2677,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2134,
+          "score": 68664,
+          "steps": 2718,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2135,
+          "score": 23528,
+          "steps": 1082,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2136,
+          "score": 67084,
+          "steps": 2771,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2137,
+          "score": 55876,
+          "steps": 2240,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2138,
+          "score": 58132,
+          "steps": 2321,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2139,
+          "score": 57916,
+          "steps": 2335,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2140,
+          "score": 43784,
+          "steps": 1985,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2141,
+          "score": 19320,
+          "steps": 985,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2142,
+          "score": 35312,
+          "steps": 1599,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2143,
+          "score": 35084,
+          "steps": 1593,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2144,
+          "score": 56712,
+          "steps": 2269,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2145,
+          "score": 67124,
+          "steps": 2643,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2146,
+          "score": 76448,
+          "steps": 3059,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2147,
+          "score": 3864,
+          "steps": 275,
+          "max_tile": 256
+        },
+        {
+          "seed": 2148,
+          "score": 26044,
+          "steps": 1175,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2149,
+          "score": 35064,
+          "steps": 1592,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2150,
+          "score": 16388,
+          "steps": 859,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2151,
+          "score": 56904,
+          "steps": 2301,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2152,
+          "score": 39276,
+          "steps": 1738,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2153,
+          "score": 76580,
+          "steps": 3081,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2154,
+          "score": 77436,
+          "steps": 3099,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2155,
+          "score": 38700,
+          "steps": 1751,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2156,
+          "score": 67228,
+          "steps": 2784,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2157,
+          "score": 12436,
+          "steps": 658,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2158,
+          "score": 56632,
+          "steps": 2307,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2159,
+          "score": 52808,
+          "steps": 2099,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2160,
+          "score": 42924,
+          "steps": 1912,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2161,
+          "score": 11716,
+          "steps": 605,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2162,
+          "score": 19780,
+          "steps": 1016,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2163,
+          "score": 9920,
+          "steps": 592,
+          "max_tile": 512
+        },
+        {
+          "seed": 2164,
+          "score": 34984,
+          "steps": 1573,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2165,
+          "score": 48080,
+          "steps": 1892,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2166,
+          "score": 57564,
+          "steps": 2322,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2167,
+          "score": 34688,
+          "steps": 1569,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2168,
+          "score": 75988,
+          "steps": 3061,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2169,
+          "score": 11608,
+          "steps": 609,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2170,
+          "score": 13936,
+          "steps": 711,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2171,
+          "score": 35492,
+          "steps": 1650,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2172,
+          "score": 26280,
+          "steps": 1184,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2173,
+          "score": 58512,
+          "steps": 2367,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2174,
+          "score": 17888,
+          "steps": 916,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2175,
+          "score": 35548,
+          "steps": 1619,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2176,
+          "score": 38860,
+          "steps": 1767,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2177,
+          "score": 78368,
+          "steps": 3154,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2178,
+          "score": 42136,
+          "steps": 1884,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2179,
+          "score": 65308,
+          "steps": 2562,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2180,
+          "score": 49600,
+          "steps": 1949,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2181,
+          "score": 69392,
+          "steps": 2752,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2182,
+          "score": 78272,
+          "steps": 3145,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2183,
+          "score": 59440,
+          "steps": 2427,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2184,
+          "score": 39104,
+          "steps": 1725,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2185,
+          "score": 59528,
+          "steps": 2403,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2186,
+          "score": 29912,
+          "steps": 1361,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2187,
+          "score": 36436,
+          "steps": 1684,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2188,
+          "score": 41996,
+          "steps": 1876,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2189,
+          "score": 55812,
+          "steps": 2256,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2190,
+          "score": 59004,
+          "steps": 2419,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2191,
+          "score": 12384,
+          "steps": 655,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2192,
+          "score": 58584,
+          "steps": 2364,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2193,
+          "score": 15584,
+          "steps": 802,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2194,
+          "score": 42404,
+          "steps": 1898,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2195,
+          "score": 35640,
+          "steps": 1626,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2196,
+          "score": 34428,
+          "steps": 1563,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2197,
+          "score": 19912,
+          "steps": 1027,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2198,
+          "score": 59888,
+          "steps": 2414,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2199,
+          "score": 37436,
+          "steps": 1693,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2200,
+          "score": 20776,
+          "steps": 1015,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2201,
+          "score": 74004,
+          "steps": 2943,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2202,
+          "score": 33204,
+          "steps": 1481,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2203,
+          "score": 65520,
+          "steps": 2551,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2204,
+          "score": 35096,
+          "steps": 1594,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2205,
+          "score": 24684,
+          "steps": 1101,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2206,
+          "score": 34480,
+          "steps": 1560,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2207,
+          "score": 15080,
+          "steps": 778,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2208,
+          "score": 58844,
+          "steps": 2405,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2209,
+          "score": 33240,
+          "steps": 1464,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2210,
+          "score": 37036,
+          "steps": 1690,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2211,
+          "score": 33412,
+          "steps": 1506,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2212,
+          "score": 33628,
+          "steps": 1522,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2213,
+          "score": 54856,
+          "steps": 2179,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2214,
+          "score": 78256,
+          "steps": 3167,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2215,
+          "score": 35060,
+          "steps": 1577,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2216,
+          "score": 30796,
+          "steps": 1427,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2217,
+          "score": 33048,
+          "steps": 1493,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2218,
+          "score": 20948,
+          "steps": 1077,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2219,
+          "score": 35084,
+          "steps": 1587,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2220,
+          "score": 34708,
+          "steps": 1567,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2221,
+          "score": 119900,
+          "steps": 4373,
+          "max_tile": 8192
+        },
+        {
+          "seed": 2222,
+          "score": 16388,
+          "steps": 881,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2223,
+          "score": 73476,
+          "steps": 2992,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2224,
+          "score": 78088,
+          "steps": 3141,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2225,
+          "score": 31880,
+          "steps": 1431,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2226,
+          "score": 62784,
+          "steps": 2519,
+          "max_tile": 4096
+        }
+      ],
+      "best": {
+        "seed": 2221,
+        "score": 119900,
+        "steps": 4373,
+        "max_tile": 8192
+      }
+    },
+    {
+      "label": "original_state",
+      "method": "state",
+      "sha256": "0e85252eec508df0f0ea25d0a68a1cc1dd539f8c3f03680c7b5e38a94ee139be",
+      "mean_score": 40487.18,
+      "episodes": [
+        {
+          "seed": 2027,
+          "score": 40028,
+          "steps": 1798,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2028,
+          "score": 69148,
+          "steps": 2742,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2029,
+          "score": 42332,
+          "steps": 1915,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2030,
+          "score": 80436,
+          "steps": 3272,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2031,
+          "score": 26316,
+          "steps": 1199,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2032,
+          "score": 36656,
+          "steps": 1692,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2033,
+          "score": 43856,
+          "steps": 1987,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2034,
+          "score": 61696,
+          "steps": 2539,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2035,
+          "score": 38876,
+          "steps": 1783,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2036,
+          "score": 37452,
+          "steps": 1653,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2037,
+          "score": 3508,
+          "steps": 260,
+          "max_tile": 256
+        },
+        {
+          "seed": 2038,
+          "score": 53356,
+          "steps": 2092,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2039,
+          "score": 67176,
+          "steps": 2736,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2040,
+          "score": 87044,
+          "steps": 3535,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2041,
+          "score": 60184,
+          "steps": 2458,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2042,
+          "score": 34112,
+          "steps": 1548,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2043,
+          "score": 27200,
+          "steps": 1259,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2044,
+          "score": 28532,
+          "steps": 1302,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2045,
+          "score": 20004,
+          "steps": 1033,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2046,
+          "score": 42860,
+          "steps": 1926,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2047,
+          "score": 19256,
+          "steps": 987,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2048,
+          "score": 49736,
+          "steps": 1982,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2049,
+          "score": 29932,
+          "steps": 1338,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2050,
+          "score": 75852,
+          "steps": 3006,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2051,
+          "score": 16784,
+          "steps": 851,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2052,
+          "score": 15448,
+          "steps": 796,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2053,
+          "score": 35100,
+          "steps": 1597,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2054,
+          "score": 28600,
+          "steps": 1337,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2055,
+          "score": 26556,
+          "steps": 1217,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2056,
+          "score": 16196,
+          "steps": 853,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2057,
+          "score": 6044,
+          "steps": 370,
+          "max_tile": 512
+        },
+        {
+          "seed": 2058,
+          "score": 43672,
+          "steps": 1961,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2059,
+          "score": 13980,
+          "steps": 747,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2060,
+          "score": 7100,
+          "steps": 433,
+          "max_tile": 512
+        },
+        {
+          "seed": 2061,
+          "score": 42664,
+          "steps": 1924,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2062,
+          "score": 34804,
+          "steps": 1580,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2063,
+          "score": 43576,
+          "steps": 1945,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2064,
+          "score": 29964,
+          "steps": 1379,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2065,
+          "score": 32700,
+          "steps": 1486,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2066,
+          "score": 34708,
+          "steps": 1568,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2067,
+          "score": 67524,
+          "steps": 2670,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2068,
+          "score": 7196,
+          "steps": 444,
+          "max_tile": 512
+        },
+        {
+          "seed": 2069,
+          "score": 36716,
+          "steps": 1674,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2070,
+          "score": 55124,
+          "steps": 2182,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2071,
+          "score": 35000,
+          "steps": 1577,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2072,
+          "score": 15796,
+          "steps": 813,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2073,
+          "score": 30092,
+          "steps": 1378,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2074,
+          "score": 57516,
+          "steps": 2362,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2075,
+          "score": 16280,
+          "steps": 852,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2076,
+          "score": 58736,
+          "steps": 2377,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2077,
+          "score": 59696,
+          "steps": 2427,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2078,
+          "score": 42116,
+          "steps": 1874,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2079,
+          "score": 43280,
+          "steps": 1939,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2080,
+          "score": 110384,
+          "steps": 3991,
+          "max_tile": 8192
+        },
+        {
+          "seed": 2081,
+          "score": 14636,
+          "steps": 763,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2082,
+          "score": 44836,
+          "steps": 2050,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2083,
+          "score": 43540,
+          "steps": 1940,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2084,
+          "score": 31448,
+          "steps": 1409,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2085,
+          "score": 31388,
+          "steps": 1399,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2086,
+          "score": 30460,
+          "steps": 1358,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2087,
+          "score": 67960,
+          "steps": 2798,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2088,
+          "score": 18940,
+          "steps": 958,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2089,
+          "score": 43404,
+          "steps": 1966,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2090,
+          "score": 33640,
+          "steps": 1517,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2091,
+          "score": 51424,
+          "steps": 2053,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2092,
+          "score": 8940,
+          "steps": 523,
+          "max_tile": 512
+        },
+        {
+          "seed": 2093,
+          "score": 50044,
+          "steps": 1999,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2094,
+          "score": 54768,
+          "steps": 2157,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2095,
+          "score": 8076,
+          "steps": 489,
+          "max_tile": 512
+        },
+        {
+          "seed": 2096,
+          "score": 12896,
+          "steps": 727,
+          "max_tile": 512
+        },
+        {
+          "seed": 2097,
+          "score": 41436,
+          "steps": 1847,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2098,
+          "score": 38900,
+          "steps": 1785,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2099,
+          "score": 27680,
+          "steps": 1269,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2100,
+          "score": 110284,
+          "steps": 3967,
+          "max_tile": 8192
+        },
+        {
+          "seed": 2101,
+          "score": 55540,
+          "steps": 2241,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2102,
+          "score": 67736,
+          "steps": 2774,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2103,
+          "score": 77904,
+          "steps": 3154,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2104,
+          "score": 67124,
+          "steps": 2744,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2105,
+          "score": 60036,
+          "steps": 2437,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2106,
+          "score": 18648,
+          "steps": 946,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2107,
+          "score": 26916,
+          "steps": 1240,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2108,
+          "score": 43040,
+          "steps": 1927,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2109,
+          "score": 34152,
+          "steps": 1545,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2110,
+          "score": 66456,
+          "steps": 2675,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2111,
+          "score": 42964,
+          "steps": 1921,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2112,
+          "score": 67932,
+          "steps": 2806,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2113,
+          "score": 14160,
+          "steps": 765,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2114,
+          "score": 30176,
+          "steps": 1405,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2115,
+          "score": 39008,
+          "steps": 1737,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2116,
+          "score": 76096,
+          "steps": 3040,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2117,
+          "score": 59644,
+          "steps": 2409,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2118,
+          "score": 39780,
+          "steps": 1748,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2119,
+          "score": 19456,
+          "steps": 996,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2120,
+          "score": 35332,
+          "steps": 1585,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2121,
+          "score": 29672,
+          "steps": 1348,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2122,
+          "score": 42332,
+          "steps": 1897,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2123,
+          "score": 56024,
+          "steps": 2265,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2124,
+          "score": 83204,
+          "steps": 3212,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2125,
+          "score": 17412,
+          "steps": 924,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2126,
+          "score": 61188,
+          "steps": 2512,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2127,
+          "score": 26212,
+          "steps": 1178,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2128,
+          "score": 7444,
+          "steps": 449,
+          "max_tile": 512
+        },
+        {
+          "seed": 2129,
+          "score": 29552,
+          "steps": 1360,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2130,
+          "score": 32596,
+          "steps": 1434,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2131,
+          "score": 34572,
+          "steps": 1571,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2132,
+          "score": 33948,
+          "steps": 1521,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2133,
+          "score": 25880,
+          "steps": 1165,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2134,
+          "score": 16500,
+          "steps": 863,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2135,
+          "score": 34688,
+          "steps": 1568,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2136,
+          "score": 27160,
+          "steps": 1264,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2137,
+          "score": 27352,
+          "steps": 1257,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2138,
+          "score": 43736,
+          "steps": 1961,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2139,
+          "score": 36616,
+          "steps": 1665,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2140,
+          "score": 37956,
+          "steps": 1721,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2141,
+          "score": 40132,
+          "steps": 1793,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2142,
+          "score": 6152,
+          "steps": 393,
+          "max_tile": 512
+        },
+        {
+          "seed": 2143,
+          "score": 42776,
+          "steps": 1911,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2144,
+          "score": 45128,
+          "steps": 2049,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2145,
+          "score": 67504,
+          "steps": 2679,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2146,
+          "score": 42040,
+          "steps": 1882,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2147,
+          "score": 38572,
+          "steps": 1756,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2148,
+          "score": 14008,
+          "steps": 750,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2149,
+          "score": 49960,
+          "steps": 1990,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2150,
+          "score": 15832,
+          "steps": 814,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2151,
+          "score": 58644,
+          "steps": 2373,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2152,
+          "score": 35324,
+          "steps": 1608,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2153,
+          "score": 43740,
+          "steps": 1989,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2154,
+          "score": 16980,
+          "steps": 868,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2155,
+          "score": 43552,
+          "steps": 1947,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2156,
+          "score": 26752,
+          "steps": 1229,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2157,
+          "score": 31420,
+          "steps": 1421,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2158,
+          "score": 69144,
+          "steps": 2777,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2159,
+          "score": 19944,
+          "steps": 1023,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2160,
+          "score": 41916,
+          "steps": 1867,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2161,
+          "score": 8580,
+          "steps": 512,
+          "max_tile": 512
+        },
+        {
+          "seed": 2162,
+          "score": 37100,
+          "steps": 1668,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2163,
+          "score": 24648,
+          "steps": 1130,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2164,
+          "score": 21020,
+          "steps": 1030,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2165,
+          "score": 42168,
+          "steps": 1897,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2166,
+          "score": 35012,
+          "steps": 1586,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2167,
+          "score": 15972,
+          "steps": 816,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2168,
+          "score": 34372,
+          "steps": 1564,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2169,
+          "score": 60212,
+          "steps": 2455,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2170,
+          "score": 59392,
+          "steps": 2407,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2171,
+          "score": 43740,
+          "steps": 2006,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2172,
+          "score": 50688,
+          "steps": 2032,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2173,
+          "score": 42884,
+          "steps": 1922,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2174,
+          "score": 30124,
+          "steps": 1328,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2175,
+          "score": 33156,
+          "steps": 1502,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2176,
+          "score": 76484,
+          "steps": 3056,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2177,
+          "score": 66960,
+          "steps": 2706,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2178,
+          "score": 67560,
+          "steps": 2671,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2179,
+          "score": 42912,
+          "steps": 1913,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2180,
+          "score": 35404,
+          "steps": 1603,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2181,
+          "score": 42960,
+          "steps": 1909,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2182,
+          "score": 59084,
+          "steps": 2387,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2183,
+          "score": 43036,
+          "steps": 1927,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2184,
+          "score": 78284,
+          "steps": 3154,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2185,
+          "score": 43396,
+          "steps": 1937,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2186,
+          "score": 77536,
+          "steps": 3142,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2187,
+          "score": 64204,
+          "steps": 2619,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2188,
+          "score": 31920,
+          "steps": 1451,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2189,
+          "score": 47044,
+          "steps": 1840,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2190,
+          "score": 27120,
+          "steps": 1261,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2191,
+          "score": 105728,
+          "steps": 3788,
+          "max_tile": 8192
+        },
+        {
+          "seed": 2192,
+          "score": 65932,
+          "steps": 2675,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2193,
+          "score": 13972,
+          "steps": 741,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2194,
+          "score": 6632,
+          "steps": 404,
+          "max_tile": 512
+        },
+        {
+          "seed": 2195,
+          "score": 77952,
+          "steps": 3154,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2196,
+          "score": 19500,
+          "steps": 1020,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2197,
+          "score": 27620,
+          "steps": 1278,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2198,
+          "score": 43548,
+          "steps": 1942,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2199,
+          "score": 42008,
+          "steps": 1863,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2200,
+          "score": 20964,
+          "steps": 1080,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2201,
+          "score": 77512,
+          "steps": 3144,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2202,
+          "score": 32376,
+          "steps": 1454,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2203,
+          "score": 59640,
+          "steps": 2414,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2204,
+          "score": 46172,
+          "steps": 1800,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2205,
+          "score": 43932,
+          "steps": 2006,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2206,
+          "score": 7236,
+          "steps": 451,
+          "max_tile": 512
+        },
+        {
+          "seed": 2207,
+          "score": 12420,
+          "steps": 716,
+          "max_tile": 512
+        },
+        {
+          "seed": 2208,
+          "score": 59556,
+          "steps": 2455,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2209,
+          "score": 40076,
+          "steps": 1793,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2210,
+          "score": 36560,
+          "steps": 1682,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2211,
+          "score": 54380,
+          "steps": 2215,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2212,
+          "score": 34976,
+          "steps": 1588,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2213,
+          "score": 43332,
+          "steps": 1948,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2214,
+          "score": 15928,
+          "steps": 826,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2215,
+          "score": 34716,
+          "steps": 1548,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2216,
+          "score": 64988,
+          "steps": 2532,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2217,
+          "score": 15692,
+          "steps": 808,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2218,
+          "score": 39040,
+          "steps": 1803,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2219,
+          "score": 65652,
+          "steps": 2578,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2220,
+          "score": 78076,
+          "steps": 3139,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2221,
+          "score": 43472,
+          "steps": 1939,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2222,
+          "score": 36320,
+          "steps": 1677,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2223,
+          "score": 27420,
+          "steps": 1273,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2224,
+          "score": 31516,
+          "steps": 1400,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2225,
+          "score": 18348,
+          "steps": 935,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2226,
+          "score": 12008,
+          "steps": 633,
+          "max_tile": 1024
+        }
+      ],
+      "best": {
+        "seed": 2080,
+        "score": 110384,
+        "steps": 3991,
+        "max_tile": 8192
+      }
+    },
+    {
+      "label": "desktop_afterstate",
+      "method": "afterstate",
+      "sha256": "4d11d55e43a559b0e340769f8b6a7bfb78f8d9ce1829bc48394f895c891c911f",
+      "mean_score": 41984.18,
+      "episodes": [
+        {
+          "seed": 2027,
+          "score": 3292,
+          "steps": 238,
+          "max_tile": 256
+        },
+        {
+          "seed": 2028,
+          "score": 51032,
+          "steps": 2053,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2029,
+          "score": 19904,
+          "steps": 976,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2030,
+          "score": 26428,
+          "steps": 1210,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2031,
+          "score": 62008,
+          "steps": 2479,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2032,
+          "score": 27848,
+          "steps": 1262,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2033,
+          "score": 61588,
+          "steps": 2533,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2034,
+          "score": 22864,
+          "steps": 1034,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2035,
+          "score": 14716,
+          "steps": 748,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2036,
+          "score": 45236,
+          "steps": 1768,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2037,
+          "score": 33488,
+          "steps": 1529,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2038,
+          "score": 32056,
+          "steps": 1437,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2039,
+          "score": 78248,
+          "steps": 3155,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2040,
+          "score": 25356,
+          "steps": 1134,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2041,
+          "score": 67836,
+          "steps": 2678,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2042,
+          "score": 51616,
+          "steps": 2051,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2043,
+          "score": 41424,
+          "steps": 1844,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2044,
+          "score": 35124,
+          "steps": 1597,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2045,
+          "score": 14972,
+          "steps": 762,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2046,
+          "score": 33056,
+          "steps": 1491,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2047,
+          "score": 34340,
+          "steps": 1546,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2048,
+          "score": 48512,
+          "steps": 1923,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2049,
+          "score": 79504,
+          "steps": 3233,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2050,
+          "score": 8440,
+          "steps": 507,
+          "max_tile": 512
+        },
+        {
+          "seed": 2051,
+          "score": 6312,
+          "steps": 375,
+          "max_tile": 512
+        },
+        {
+          "seed": 2052,
+          "score": 68216,
+          "steps": 2799,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2053,
+          "score": 17136,
+          "steps": 892,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2054,
+          "score": 62784,
+          "steps": 2595,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2055,
+          "score": 19700,
+          "steps": 1018,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2056,
+          "score": 56812,
+          "steps": 2313,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2057,
+          "score": 15452,
+          "steps": 787,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2058,
+          "score": 7024,
+          "steps": 423,
+          "max_tile": 512
+        },
+        {
+          "seed": 2059,
+          "score": 71924,
+          "steps": 2939,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2060,
+          "score": 16192,
+          "steps": 833,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2061,
+          "score": 54920,
+          "steps": 2189,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2062,
+          "score": 36776,
+          "steps": 1696,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2063,
+          "score": 80556,
+          "steps": 3263,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2064,
+          "score": 46204,
+          "steps": 1808,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2065,
+          "score": 42196,
+          "steps": 1892,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2066,
+          "score": 66936,
+          "steps": 2737,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2067,
+          "score": 33652,
+          "steps": 1518,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2068,
+          "score": 68588,
+          "steps": 2738,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2069,
+          "score": 7300,
+          "steps": 430,
+          "max_tile": 512
+        },
+        {
+          "seed": 2070,
+          "score": 57316,
+          "steps": 2277,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2071,
+          "score": 46132,
+          "steps": 1785,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2072,
+          "score": 16532,
+          "steps": 848,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2073,
+          "score": 36688,
+          "steps": 1679,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2074,
+          "score": 78920,
+          "steps": 3202,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2075,
+          "score": 41392,
+          "steps": 1825,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2076,
+          "score": 65364,
+          "steps": 2560,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2077,
+          "score": 34108,
+          "steps": 1536,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2078,
+          "score": 26924,
+          "steps": 1227,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2079,
+          "score": 31416,
+          "steps": 1401,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2080,
+          "score": 42748,
+          "steps": 1936,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2081,
+          "score": 24776,
+          "steps": 1119,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2082,
+          "score": 17236,
+          "steps": 912,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2083,
+          "score": 35832,
+          "steps": 1603,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2084,
+          "score": 6008,
+          "steps": 377,
+          "max_tile": 512
+        },
+        {
+          "seed": 2085,
+          "score": 58588,
+          "steps": 2365,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2086,
+          "score": 74452,
+          "steps": 2980,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2087,
+          "score": 39680,
+          "steps": 1774,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2088,
+          "score": 23988,
+          "steps": 1070,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2089,
+          "score": 8256,
+          "steps": 511,
+          "max_tile": 512
+        },
+        {
+          "seed": 2090,
+          "score": 48256,
+          "steps": 1889,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2091,
+          "score": 60740,
+          "steps": 2451,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2092,
+          "score": 44136,
+          "steps": 1650,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2093,
+          "score": 34784,
+          "steps": 1571,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2094,
+          "score": 24496,
+          "steps": 1090,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2095,
+          "score": 78116,
+          "steps": 3156,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2096,
+          "score": 34680,
+          "steps": 1547,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2097,
+          "score": 69904,
+          "steps": 2804,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2098,
+          "score": 66544,
+          "steps": 2702,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2099,
+          "score": 45608,
+          "steps": 1970,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2100,
+          "score": 35780,
+          "steps": 1618,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2101,
+          "score": 54712,
+          "steps": 2191,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2102,
+          "score": 34740,
+          "steps": 1561,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2103,
+          "score": 24952,
+          "steps": 1129,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2104,
+          "score": 28128,
+          "steps": 1267,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2105,
+          "score": 69584,
+          "steps": 2778,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2106,
+          "score": 34264,
+          "steps": 1540,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2107,
+          "score": 18072,
+          "steps": 918,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2108,
+          "score": 53812,
+          "steps": 2178,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2109,
+          "score": 35032,
+          "steps": 1588,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2110,
+          "score": 34904,
+          "steps": 1555,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2111,
+          "score": 64244,
+          "steps": 2482,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2112,
+          "score": 31392,
+          "steps": 1399,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2113,
+          "score": 36000,
+          "steps": 1651,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2114,
+          "score": 35204,
+          "steps": 1615,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2115,
+          "score": 72464,
+          "steps": 2861,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2116,
+          "score": 22588,
+          "steps": 1009,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2117,
+          "score": 3840,
+          "steps": 272,
+          "max_tile": 256
+        },
+        {
+          "seed": 2118,
+          "score": 54680,
+          "steps": 2140,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2119,
+          "score": 53820,
+          "steps": 2159,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2120,
+          "score": 14816,
+          "steps": 747,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2121,
+          "score": 69592,
+          "steps": 2763,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2122,
+          "score": 41648,
+          "steps": 1852,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2123,
+          "score": 33280,
+          "steps": 1497,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2124,
+          "score": 31664,
+          "steps": 1394,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2125,
+          "score": 65640,
+          "steps": 2594,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2126,
+          "score": 67712,
+          "steps": 2803,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2127,
+          "score": 59512,
+          "steps": 2405,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2128,
+          "score": 11888,
+          "steps": 616,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2129,
+          "score": 3564,
+          "steps": 267,
+          "max_tile": 256
+        },
+        {
+          "seed": 2130,
+          "score": 121160,
+          "steps": 4385,
+          "max_tile": 8192
+        },
+        {
+          "seed": 2131,
+          "score": 9156,
+          "steps": 556,
+          "max_tile": 512
+        },
+        {
+          "seed": 2132,
+          "score": 28384,
+          "steps": 1273,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2133,
+          "score": 66760,
+          "steps": 2587,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2134,
+          "score": 47704,
+          "steps": 1858,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2135,
+          "score": 35004,
+          "steps": 1583,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2136,
+          "score": 76664,
+          "steps": 3096,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2137,
+          "score": 32272,
+          "steps": 1394,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2138,
+          "score": 23912,
+          "steps": 1071,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2139,
+          "score": 51436,
+          "steps": 2059,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2140,
+          "score": 67344,
+          "steps": 2771,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2141,
+          "score": 34312,
+          "steps": 1534,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2142,
+          "score": 33380,
+          "steps": 1510,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2143,
+          "score": 12548,
+          "steps": 669,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2144,
+          "score": 54108,
+          "steps": 2203,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2145,
+          "score": 68120,
+          "steps": 2679,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2146,
+          "score": 40304,
+          "steps": 1820,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2147,
+          "score": 43560,
+          "steps": 1961,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2148,
+          "score": 54476,
+          "steps": 2226,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2149,
+          "score": 34996,
+          "steps": 1582,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2150,
+          "score": 16844,
+          "steps": 876,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2151,
+          "score": 70788,
+          "steps": 2848,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2152,
+          "score": 25004,
+          "steps": 1126,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2153,
+          "score": 60912,
+          "steps": 2492,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2154,
+          "score": 22732,
+          "steps": 1010,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2155,
+          "score": 14504,
+          "steps": 734,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2156,
+          "score": 24764,
+          "steps": 1120,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2157,
+          "score": 56924,
+          "steps": 2317,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2158,
+          "score": 65804,
+          "steps": 2610,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2159,
+          "score": 73680,
+          "steps": 2911,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2160,
+          "score": 35284,
+          "steps": 1589,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2161,
+          "score": 34088,
+          "steps": 1530,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2162,
+          "score": 16872,
+          "steps": 870,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2163,
+          "score": 33420,
+          "steps": 1493,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2164,
+          "score": 49900,
+          "steps": 1970,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2165,
+          "score": 62620,
+          "steps": 2530,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2166,
+          "score": 8084,
+          "steps": 492,
+          "max_tile": 512
+        },
+        {
+          "seed": 2167,
+          "score": 17828,
+          "steps": 936,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2168,
+          "score": 74340,
+          "steps": 2966,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2169,
+          "score": 30892,
+          "steps": 1450,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2170,
+          "score": 14096,
+          "steps": 721,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2171,
+          "score": 49108,
+          "steps": 1974,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2172,
+          "score": 26968,
+          "steps": 1233,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2173,
+          "score": 13272,
+          "steps": 695,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2174,
+          "score": 30464,
+          "steps": 1340,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2175,
+          "score": 50764,
+          "steps": 2047,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2176,
+          "score": 77720,
+          "steps": 3125,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2177,
+          "score": 101280,
+          "steps": 3530,
+          "max_tile": 8192
+        },
+        {
+          "seed": 2178,
+          "score": 53264,
+          "steps": 2091,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2179,
+          "score": 78716,
+          "steps": 3183,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2180,
+          "score": 10308,
+          "steps": 536,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2181,
+          "score": 15560,
+          "steps": 800,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2182,
+          "score": 51460,
+          "steps": 2068,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2183,
+          "score": 35520,
+          "steps": 1614,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2184,
+          "score": 11820,
+          "steps": 619,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2185,
+          "score": 16912,
+          "steps": 875,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2186,
+          "score": 69944,
+          "steps": 2805,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2187,
+          "score": 68772,
+          "steps": 2730,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2188,
+          "score": 58420,
+          "steps": 2360,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2189,
+          "score": 39980,
+          "steps": 1794,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2190,
+          "score": 49044,
+          "steps": 1966,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2191,
+          "score": 57696,
+          "steps": 2323,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2192,
+          "score": 30524,
+          "steps": 1354,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2193,
+          "score": 34628,
+          "steps": 1553,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2194,
+          "score": 32528,
+          "steps": 1475,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2195,
+          "score": 42208,
+          "steps": 1896,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2196,
+          "score": 13664,
+          "steps": 738,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2197,
+          "score": 66220,
+          "steps": 2599,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2198,
+          "score": 59232,
+          "steps": 2391,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2199,
+          "score": 57364,
+          "steps": 2289,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2200,
+          "score": 42856,
+          "steps": 1929,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2201,
+          "score": 32992,
+          "steps": 1453,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2202,
+          "score": 34320,
+          "steps": 1534,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2203,
+          "score": 53904,
+          "steps": 2176,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2204,
+          "score": 66888,
+          "steps": 2653,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2205,
+          "score": 41580,
+          "steps": 1867,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2206,
+          "score": 57472,
+          "steps": 2331,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2207,
+          "score": 24428,
+          "steps": 1093,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2208,
+          "score": 42888,
+          "steps": 1950,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2209,
+          "score": 65556,
+          "steps": 2645,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2210,
+          "score": 59764,
+          "steps": 2439,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2211,
+          "score": 6884,
+          "steps": 425,
+          "max_tile": 512
+        },
+        {
+          "seed": 2212,
+          "score": 33980,
+          "steps": 1542,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2213,
+          "score": 58344,
+          "steps": 2343,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2214,
+          "score": 68824,
+          "steps": 2747,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2215,
+          "score": 77580,
+          "steps": 3106,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2216,
+          "score": 55780,
+          "steps": 2229,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2217,
+          "score": 16540,
+          "steps": 809,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2218,
+          "score": 35060,
+          "steps": 1593,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2219,
+          "score": 78784,
+          "steps": 3201,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2220,
+          "score": 14944,
+          "steps": 787,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2221,
+          "score": 15760,
+          "steps": 826,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2222,
+          "score": 33984,
+          "steps": 1563,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2223,
+          "score": 22936,
+          "steps": 1057,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2224,
+          "score": 56092,
+          "steps": 2207,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2225,
+          "score": 25968,
+          "steps": 1161,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2226,
+          "score": 55672,
+          "steps": 2238,
+          "max_tile": 4096
+        }
+      ],
+      "best": {
+        "seed": 2130,
+        "score": 121160,
+        "steps": 4385,
+        "max_tile": 8192
+      }
+    },
+    {
+      "label": "desktop_state",
+      "method": "state",
+      "sha256": "f7e6babb743ba91b3aa3773501b6925e13f9e0d822f053591cc40f3a128eed06",
+      "mean_score": 42903.14,
+      "episodes": [
+        {
+          "seed": 2027,
+          "score": 43064,
+          "steps": 1853,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2028,
+          "score": 75352,
+          "steps": 3039,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2029,
+          "score": 19360,
+          "steps": 1000,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2030,
+          "score": 60088,
+          "steps": 2452,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2031,
+          "score": 71268,
+          "steps": 2971,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2032,
+          "score": 58824,
+          "steps": 2401,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2033,
+          "score": 42784,
+          "steps": 1909,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2034,
+          "score": 43736,
+          "steps": 1985,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2035,
+          "score": 16872,
+          "steps": 870,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2036,
+          "score": 23732,
+          "steps": 1096,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2037,
+          "score": 49952,
+          "steps": 1987,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2038,
+          "score": 68032,
+          "steps": 2687,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2039,
+          "score": 35056,
+          "steps": 1592,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2040,
+          "score": 15688,
+          "steps": 801,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2041,
+          "score": 9592,
+          "steps": 550,
+          "max_tile": 512
+        },
+        {
+          "seed": 2042,
+          "score": 33576,
+          "steps": 1514,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2043,
+          "score": 39372,
+          "steps": 1777,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2044,
+          "score": 55324,
+          "steps": 2277,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2045,
+          "score": 35076,
+          "steps": 1595,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2046,
+          "score": 76516,
+          "steps": 3080,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2047,
+          "score": 43584,
+          "steps": 1974,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2048,
+          "score": 130252,
+          "steps": 4785,
+          "max_tile": 8192
+        },
+        {
+          "seed": 2049,
+          "score": 42896,
+          "steps": 1920,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2050,
+          "score": 64840,
+          "steps": 2515,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2051,
+          "score": 72644,
+          "steps": 2861,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2052,
+          "score": 77388,
+          "steps": 3097,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2053,
+          "score": 38768,
+          "steps": 1772,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2054,
+          "score": 16716,
+          "steps": 883,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2055,
+          "score": 7576,
+          "steps": 469,
+          "max_tile": 512
+        },
+        {
+          "seed": 2056,
+          "score": 31924,
+          "steps": 1457,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2057,
+          "score": 74340,
+          "steps": 2953,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2058,
+          "score": 69312,
+          "steps": 2744,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2059,
+          "score": 74876,
+          "steps": 3019,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2060,
+          "score": 39600,
+          "steps": 1784,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2061,
+          "score": 109536,
+          "steps": 3908,
+          "max_tile": 8192
+        },
+        {
+          "seed": 2062,
+          "score": 43668,
+          "steps": 1971,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2063,
+          "score": 59284,
+          "steps": 2385,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2064,
+          "score": 50924,
+          "steps": 2058,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2065,
+          "score": 12372,
+          "steps": 660,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2066,
+          "score": 47084,
+          "steps": 2075,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2067,
+          "score": 76168,
+          "steps": 3036,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2068,
+          "score": 35096,
+          "steps": 1601,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2069,
+          "score": 42116,
+          "steps": 1873,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2070,
+          "score": 58792,
+          "steps": 2361,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2071,
+          "score": 66332,
+          "steps": 2675,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2072,
+          "score": 36728,
+          "steps": 1676,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2073,
+          "score": 63144,
+          "steps": 2600,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2074,
+          "score": 58016,
+          "steps": 2361,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2075,
+          "score": 27528,
+          "steps": 1265,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2076,
+          "score": 8968,
+          "steps": 531,
+          "max_tile": 512
+        },
+        {
+          "seed": 2077,
+          "score": 43704,
+          "steps": 1961,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2078,
+          "score": 22752,
+          "steps": 1026,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2079,
+          "score": 43288,
+          "steps": 1923,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2080,
+          "score": 42220,
+          "steps": 1910,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2081,
+          "score": 31728,
+          "steps": 1445,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2082,
+          "score": 14752,
+          "steps": 771,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2083,
+          "score": 35028,
+          "steps": 1572,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2084,
+          "score": 26124,
+          "steps": 1181,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2085,
+          "score": 34884,
+          "steps": 1565,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2086,
+          "score": 42056,
+          "steps": 1873,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2087,
+          "score": 31816,
+          "steps": 1490,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2088,
+          "score": 50264,
+          "steps": 1991,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2089,
+          "score": 35040,
+          "steps": 1596,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2090,
+          "score": 60780,
+          "steps": 2506,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2091,
+          "score": 34784,
+          "steps": 1567,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2092,
+          "score": 58880,
+          "steps": 2352,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2093,
+          "score": 29836,
+          "steps": 1378,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2094,
+          "score": 43676,
+          "steps": 1958,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2095,
+          "score": 67252,
+          "steps": 2749,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2096,
+          "score": 44028,
+          "steps": 1972,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2097,
+          "score": 23520,
+          "steps": 1091,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2098,
+          "score": 9048,
+          "steps": 547,
+          "max_tile": 512
+        },
+        {
+          "seed": 2099,
+          "score": 24336,
+          "steps": 1088,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2100,
+          "score": 14236,
+          "steps": 743,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2101,
+          "score": 35060,
+          "steps": 1597,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2102,
+          "score": 19932,
+          "steps": 963,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2103,
+          "score": 58688,
+          "steps": 2379,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2104,
+          "score": 35492,
+          "steps": 1605,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2105,
+          "score": 26992,
+          "steps": 1239,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2106,
+          "score": 62748,
+          "steps": 2500,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2107,
+          "score": 14796,
+          "steps": 752,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2108,
+          "score": 25400,
+          "steps": 1130,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2109,
+          "score": 53440,
+          "steps": 2191,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2110,
+          "score": 17140,
+          "steps": 888,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2111,
+          "score": 35328,
+          "steps": 1612,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2112,
+          "score": 17732,
+          "steps": 924,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2113,
+          "score": 42836,
+          "steps": 1907,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2114,
+          "score": 30936,
+          "steps": 1398,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2115,
+          "score": 75712,
+          "steps": 3042,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2116,
+          "score": 65624,
+          "steps": 2658,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2117,
+          "score": 42508,
+          "steps": 1889,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2118,
+          "score": 43584,
+          "steps": 1936,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2119,
+          "score": 29844,
+          "steps": 1317,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2120,
+          "score": 31468,
+          "steps": 1445,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2121,
+          "score": 16660,
+          "steps": 868,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2122,
+          "score": 41464,
+          "steps": 1866,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2123,
+          "score": 25356,
+          "steps": 1144,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2124,
+          "score": 54460,
+          "steps": 2126,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2125,
+          "score": 65632,
+          "steps": 2596,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2126,
+          "score": 16928,
+          "steps": 899,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2127,
+          "score": 74092,
+          "steps": 2934,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2128,
+          "score": 7020,
+          "steps": 423,
+          "max_tile": 512
+        },
+        {
+          "seed": 2129,
+          "score": 43848,
+          "steps": 2001,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2130,
+          "score": 35808,
+          "steps": 1639,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2131,
+          "score": 43240,
+          "steps": 1962,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2132,
+          "score": 43768,
+          "steps": 1970,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2133,
+          "score": 34576,
+          "steps": 1555,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2134,
+          "score": 125284,
+          "steps": 4594,
+          "max_tile": 8192
+        },
+        {
+          "seed": 2135,
+          "score": 49884,
+          "steps": 1971,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2136,
+          "score": 50552,
+          "steps": 2031,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2137,
+          "score": 68504,
+          "steps": 2695,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2138,
+          "score": 34904,
+          "steps": 1565,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2139,
+          "score": 66884,
+          "steps": 2635,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2140,
+          "score": 17300,
+          "steps": 912,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2141,
+          "score": 37376,
+          "steps": 1619,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2142,
+          "score": 57864,
+          "steps": 2306,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2143,
+          "score": 101068,
+          "steps": 3551,
+          "max_tile": 8192
+        },
+        {
+          "seed": 2144,
+          "score": 36804,
+          "steps": 1639,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2145,
+          "score": 7988,
+          "steps": 491,
+          "max_tile": 512
+        },
+        {
+          "seed": 2146,
+          "score": 28372,
+          "steps": 1318,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2147,
+          "score": 26540,
+          "steps": 1215,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2148,
+          "score": 42976,
+          "steps": 1925,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2149,
+          "score": 65516,
+          "steps": 2699,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2150,
+          "score": 33108,
+          "steps": 1462,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2151,
+          "score": 17356,
+          "steps": 916,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2152,
+          "score": 25296,
+          "steps": 1142,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2153,
+          "score": 68680,
+          "steps": 2749,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2154,
+          "score": 88008,
+          "steps": 3474,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2155,
+          "score": 25552,
+          "steps": 1119,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2156,
+          "score": 43812,
+          "steps": 1995,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2157,
+          "score": 69096,
+          "steps": 2879,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2158,
+          "score": 27756,
+          "steps": 1260,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2159,
+          "score": 68388,
+          "steps": 2693,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2160,
+          "score": 14000,
+          "steps": 714,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2161,
+          "score": 68012,
+          "steps": 2688,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2162,
+          "score": 27816,
+          "steps": 1280,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2163,
+          "score": 9132,
+          "steps": 555,
+          "max_tile": 512
+        },
+        {
+          "seed": 2164,
+          "score": 68292,
+          "steps": 2685,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2165,
+          "score": 51872,
+          "steps": 2110,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2166,
+          "score": 15768,
+          "steps": 817,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2167,
+          "score": 77168,
+          "steps": 3116,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2168,
+          "score": 14020,
+          "steps": 750,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2169,
+          "score": 39020,
+          "steps": 1750,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2170,
+          "score": 34992,
+          "steps": 1579,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2171,
+          "score": 33692,
+          "steps": 1539,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2172,
+          "score": 6816,
+          "steps": 404,
+          "max_tile": 512
+        },
+        {
+          "seed": 2173,
+          "score": 39912,
+          "steps": 1787,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2174,
+          "score": 36392,
+          "steps": 1658,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2175,
+          "score": 43876,
+          "steps": 1991,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2176,
+          "score": 22000,
+          "steps": 1047,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2177,
+          "score": 30756,
+          "steps": 1416,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2178,
+          "score": 76880,
+          "steps": 3089,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2179,
+          "score": 37304,
+          "steps": 1622,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2180,
+          "score": 35004,
+          "steps": 1582,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2181,
+          "score": 32208,
+          "steps": 1438,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2182,
+          "score": 75148,
+          "steps": 2995,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2183,
+          "score": 5504,
+          "steps": 343,
+          "max_tile": 512
+        },
+        {
+          "seed": 2184,
+          "score": 28612,
+          "steps": 1307,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2185,
+          "score": 3968,
+          "steps": 287,
+          "max_tile": 256
+        },
+        {
+          "seed": 2186,
+          "score": 15088,
+          "steps": 771,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2187,
+          "score": 28628,
+          "steps": 1343,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2188,
+          "score": 23296,
+          "steps": 1068,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2189,
+          "score": 56520,
+          "steps": 2285,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2190,
+          "score": 35188,
+          "steps": 1608,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2191,
+          "score": 35740,
+          "steps": 1633,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2192,
+          "score": 42084,
+          "steps": 1882,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2193,
+          "score": 67320,
+          "steps": 2761,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2194,
+          "score": 75292,
+          "steps": 3015,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2195,
+          "score": 49308,
+          "steps": 1950,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2196,
+          "score": 18028,
+          "steps": 935,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2197,
+          "score": 43664,
+          "steps": 1959,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2198,
+          "score": 78348,
+          "steps": 3153,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2199,
+          "score": 35720,
+          "steps": 1622,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2200,
+          "score": 51484,
+          "steps": 2035,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2201,
+          "score": 67104,
+          "steps": 2744,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2202,
+          "score": 27852,
+          "steps": 1280,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2203,
+          "score": 63180,
+          "steps": 2418,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2204,
+          "score": 44876,
+          "steps": 1919,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2205,
+          "score": 55824,
+          "steps": 2259,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2206,
+          "score": 60380,
+          "steps": 2487,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2207,
+          "score": 14148,
+          "steps": 765,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2208,
+          "score": 50272,
+          "steps": 2024,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2209,
+          "score": 43684,
+          "steps": 1962,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2210,
+          "score": 34400,
+          "steps": 1575,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2211,
+          "score": 15564,
+          "steps": 833,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2212,
+          "score": 34984,
+          "steps": 1590,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2213,
+          "score": 18624,
+          "steps": 941,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2214,
+          "score": 33908,
+          "steps": 1518,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2215,
+          "score": 9404,
+          "steps": 574,
+          "max_tile": 512
+        },
+        {
+          "seed": 2216,
+          "score": 49848,
+          "steps": 1974,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2217,
+          "score": 21560,
+          "steps": 1116,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2218,
+          "score": 48700,
+          "steps": 1930,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2219,
+          "score": 78024,
+          "steps": 3154,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2220,
+          "score": 13348,
+          "steps": 696,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2221,
+          "score": 68880,
+          "steps": 2818,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2222,
+          "score": 34864,
+          "steps": 1595,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2223,
+          "score": 35036,
+          "steps": 1614,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2224,
+          "score": 69012,
+          "steps": 2847,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2225,
+          "score": 58936,
+          "steps": 2397,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2226,
+          "score": 73596,
+          "steps": 2913,
+          "max_tile": 4096
+        }
+      ],
+      "best": {
+        "seed": 2048,
+        "score": 130252,
+        "steps": 4785,
+        "max_tile": 8192
+      }
+    },
+    {
+      "label": "download_afterstate",
+      "method": "afterstate",
+      "sha256": "6a14927f42d307ff6c26c31158ffd685d69c53618c0f1c1aca44cac1a9e4c187",
+      "mean_score": 44315.26,
+      "episodes": [
+        {
+          "seed": 2027,
+          "score": 18460,
+          "steps": 937,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2028,
+          "score": 26012,
+          "steps": 1181,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2029,
+          "score": 27076,
+          "steps": 1254,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2030,
+          "score": 34992,
+          "steps": 1576,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2031,
+          "score": 6108,
+          "steps": 382,
+          "max_tile": 512
+        },
+        {
+          "seed": 2032,
+          "score": 68952,
+          "steps": 2753,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2033,
+          "score": 60796,
+          "steps": 2510,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2034,
+          "score": 20972,
+          "steps": 1084,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2035,
+          "score": 65880,
+          "steps": 2593,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2036,
+          "score": 37580,
+          "steps": 1731,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2037,
+          "score": 47180,
+          "steps": 2130,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2038,
+          "score": 59288,
+          "steps": 2406,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2039,
+          "score": 35712,
+          "steps": 1631,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2040,
+          "score": 38740,
+          "steps": 1749,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2041,
+          "score": 102056,
+          "steps": 3604,
+          "max_tile": 8192
+        },
+        {
+          "seed": 2042,
+          "score": 34548,
+          "steps": 1564,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2043,
+          "score": 58700,
+          "steps": 2382,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2044,
+          "score": 27192,
+          "steps": 1261,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2045,
+          "score": 63272,
+          "steps": 2566,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2046,
+          "score": 43212,
+          "steps": 1954,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2047,
+          "score": 69072,
+          "steps": 2866,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2048,
+          "score": 48660,
+          "steps": 1933,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2049,
+          "score": 13132,
+          "steps": 706,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2050,
+          "score": 27280,
+          "steps": 1273,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2051,
+          "score": 15692,
+          "steps": 798,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2052,
+          "score": 17084,
+          "steps": 863,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2053,
+          "score": 53412,
+          "steps": 2164,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2054,
+          "score": 9040,
+          "steps": 544,
+          "max_tile": 512
+        },
+        {
+          "seed": 2055,
+          "score": 73060,
+          "steps": 2967,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2056,
+          "score": 34104,
+          "steps": 1546,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2057,
+          "score": 27588,
+          "steps": 1217,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2058,
+          "score": 77104,
+          "steps": 3084,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2059,
+          "score": 78972,
+          "steps": 3230,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2060,
+          "score": 31396,
+          "steps": 1416,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2061,
+          "score": 7764,
+          "steps": 466,
+          "max_tile": 512
+        },
+        {
+          "seed": 2062,
+          "score": 78232,
+          "steps": 3169,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2063,
+          "score": 12400,
+          "steps": 647,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2064,
+          "score": 87996,
+          "steps": 3483,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2065,
+          "score": 78240,
+          "steps": 3163,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2066,
+          "score": 36764,
+          "steps": 1685,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2067,
+          "score": 59332,
+          "steps": 2416,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2068,
+          "score": 58852,
+          "steps": 2393,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2069,
+          "score": 21548,
+          "steps": 1017,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2070,
+          "score": 76192,
+          "steps": 3017,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2071,
+          "score": 69676,
+          "steps": 2759,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2072,
+          "score": 69660,
+          "steps": 2774,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2073,
+          "score": 58340,
+          "steps": 2340,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2074,
+          "score": 47900,
+          "steps": 1909,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2075,
+          "score": 71000,
+          "steps": 2837,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2076,
+          "score": 13852,
+          "steps": 723,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2077,
+          "score": 28428,
+          "steps": 1278,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2078,
+          "score": 78052,
+          "steps": 3146,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2079,
+          "score": 80060,
+          "steps": 3198,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2080,
+          "score": 54708,
+          "steps": 2174,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2081,
+          "score": 30496,
+          "steps": 1375,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2082,
+          "score": 77548,
+          "steps": 3131,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2083,
+          "score": 76388,
+          "steps": 3017,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2084,
+          "score": 15544,
+          "steps": 799,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2085,
+          "score": 73260,
+          "steps": 2902,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2086,
+          "score": 54968,
+          "steps": 2186,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2087,
+          "score": 19376,
+          "steps": 999,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2088,
+          "score": 47948,
+          "steps": 1856,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2089,
+          "score": 14964,
+          "steps": 776,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2090,
+          "score": 33328,
+          "steps": 1490,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2091,
+          "score": 34408,
+          "steps": 1545,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2092,
+          "score": 26384,
+          "steps": 1187,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2093,
+          "score": 67912,
+          "steps": 2685,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2094,
+          "score": 28484,
+          "steps": 1288,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2095,
+          "score": 27068,
+          "steps": 1251,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2096,
+          "score": 88688,
+          "steps": 3510,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2097,
+          "score": 62032,
+          "steps": 2549,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2098,
+          "score": 57620,
+          "steps": 2310,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2099,
+          "score": 8016,
+          "steps": 486,
+          "max_tile": 512
+        },
+        {
+          "seed": 2100,
+          "score": 34740,
+          "steps": 1576,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2101,
+          "score": 26516,
+          "steps": 1216,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2102,
+          "score": 82896,
+          "steps": 3328,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2103,
+          "score": 8784,
+          "steps": 533,
+          "max_tile": 512
+        },
+        {
+          "seed": 2104,
+          "score": 56812,
+          "steps": 2302,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2105,
+          "score": 39664,
+          "steps": 1756,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2106,
+          "score": 66040,
+          "steps": 2665,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2107,
+          "score": 41228,
+          "steps": 1812,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2108,
+          "score": 57068,
+          "steps": 2282,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2109,
+          "score": 69844,
+          "steps": 2785,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2110,
+          "score": 50784,
+          "steps": 2019,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2111,
+          "score": 31840,
+          "steps": 1450,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2112,
+          "score": 54532,
+          "steps": 2153,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2113,
+          "score": 33588,
+          "steps": 1506,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2114,
+          "score": 27220,
+          "steps": 1278,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2115,
+          "score": 57272,
+          "steps": 2313,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2116,
+          "score": 60108,
+          "steps": 2420,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2117,
+          "score": 67700,
+          "steps": 2765,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2118,
+          "score": 55300,
+          "steps": 2192,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2119,
+          "score": 32824,
+          "steps": 1446,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2120,
+          "score": 66908,
+          "steps": 2726,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2121,
+          "score": 34252,
+          "steps": 1519,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2122,
+          "score": 78152,
+          "steps": 3154,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2123,
+          "score": 31856,
+          "steps": 1446,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2124,
+          "score": 33108,
+          "steps": 1445,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2125,
+          "score": 59736,
+          "steps": 2449,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2126,
+          "score": 7500,
+          "steps": 463,
+          "max_tile": 512
+        },
+        {
+          "seed": 2127,
+          "score": 72200,
+          "steps": 2830,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2128,
+          "score": 65884,
+          "steps": 2587,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2129,
+          "score": 73848,
+          "steps": 2959,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2130,
+          "score": 78092,
+          "steps": 3155,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2131,
+          "score": 35464,
+          "steps": 1633,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2132,
+          "score": 14196,
+          "steps": 728,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2133,
+          "score": 18992,
+          "steps": 920,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2134,
+          "score": 26628,
+          "steps": 1218,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2135,
+          "score": 42736,
+          "steps": 1915,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2136,
+          "score": 25708,
+          "steps": 1163,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2137,
+          "score": 106120,
+          "steps": 3741,
+          "max_tile": 8192
+        },
+        {
+          "seed": 2138,
+          "score": 64832,
+          "steps": 2503,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2139,
+          "score": 34948,
+          "steps": 1569,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2140,
+          "score": 70024,
+          "steps": 2817,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2141,
+          "score": 66140,
+          "steps": 2596,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2142,
+          "score": 33140,
+          "steps": 1467,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2143,
+          "score": 31292,
+          "steps": 1406,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2144,
+          "score": 17244,
+          "steps": 888,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2145,
+          "score": 57704,
+          "steps": 2318,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2146,
+          "score": 34788,
+          "steps": 1573,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2147,
+          "score": 37932,
+          "steps": 1735,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2148,
+          "score": 14560,
+          "steps": 756,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2149,
+          "score": 19224,
+          "steps": 982,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2150,
+          "score": 77896,
+          "steps": 3129,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2151,
+          "score": 30252,
+          "steps": 1355,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2152,
+          "score": 64280,
+          "steps": 2501,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2153,
+          "score": 72748,
+          "steps": 2887,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2154,
+          "score": 32436,
+          "steps": 1439,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2155,
+          "score": 29320,
+          "steps": 1324,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2156,
+          "score": 34648,
+          "steps": 1574,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2157,
+          "score": 53328,
+          "steps": 2170,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2158,
+          "score": 74404,
+          "steps": 2983,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2159,
+          "score": 41884,
+          "steps": 1858,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2160,
+          "score": 52320,
+          "steps": 2118,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2161,
+          "score": 34108,
+          "steps": 1514,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2162,
+          "score": 25868,
+          "steps": 1167,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2163,
+          "score": 3400,
+          "steps": 254,
+          "max_tile": 256
+        },
+        {
+          "seed": 2164,
+          "score": 89068,
+          "steps": 3547,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2165,
+          "score": 57012,
+          "steps": 2286,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2166,
+          "score": 30256,
+          "steps": 1404,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2167,
+          "score": 35108,
+          "steps": 1599,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2168,
+          "score": 9124,
+          "steps": 548,
+          "max_tile": 512
+        },
+        {
+          "seed": 2169,
+          "score": 3500,
+          "steps": 262,
+          "max_tile": 256
+        },
+        {
+          "seed": 2170,
+          "score": 58380,
+          "steps": 2352,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2171,
+          "score": 58068,
+          "steps": 2358,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2172,
+          "score": 62532,
+          "steps": 2572,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2173,
+          "score": 39540,
+          "steps": 1641,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2174,
+          "score": 43740,
+          "steps": 1975,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2175,
+          "score": 46780,
+          "steps": 1839,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2176,
+          "score": 58796,
+          "steps": 2382,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2177,
+          "score": 16868,
+          "steps": 868,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2178,
+          "score": 39568,
+          "steps": 1763,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2179,
+          "score": 34556,
+          "steps": 1556,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2180,
+          "score": 34388,
+          "steps": 1542,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2181,
+          "score": 120648,
+          "steps": 4323,
+          "max_tile": 8192
+        },
+        {
+          "seed": 2182,
+          "score": 40780,
+          "steps": 1807,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2183,
+          "score": 31964,
+          "steps": 1445,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2184,
+          "score": 15800,
+          "steps": 814,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2185,
+          "score": 54992,
+          "steps": 2224,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2186,
+          "score": 11556,
+          "steps": 600,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2187,
+          "score": 74380,
+          "steps": 2989,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2188,
+          "score": 25220,
+          "steps": 1139,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2189,
+          "score": 51596,
+          "steps": 2083,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2190,
+          "score": 53360,
+          "steps": 2167,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2191,
+          "score": 76532,
+          "steps": 3086,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2192,
+          "score": 30228,
+          "steps": 1400,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2193,
+          "score": 22808,
+          "steps": 1022,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2194,
+          "score": 65480,
+          "steps": 2577,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2195,
+          "score": 35080,
+          "steps": 1592,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2196,
+          "score": 5656,
+          "steps": 353,
+          "max_tile": 512
+        },
+        {
+          "seed": 2197,
+          "score": 75632,
+          "steps": 3016,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2198,
+          "score": 31132,
+          "steps": 1379,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2199,
+          "score": 16380,
+          "steps": 851,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2200,
+          "score": 41556,
+          "steps": 1875,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2201,
+          "score": 53680,
+          "steps": 2167,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2202,
+          "score": 16208,
+          "steps": 852,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2203,
+          "score": 35096,
+          "steps": 1597,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2204,
+          "score": 24240,
+          "steps": 1197,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2205,
+          "score": 43056,
+          "steps": 1944,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2206,
+          "score": 33696,
+          "steps": 1524,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2207,
+          "score": 17064,
+          "steps": 886,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2208,
+          "score": 69504,
+          "steps": 2784,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2209,
+          "score": 73556,
+          "steps": 2917,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2210,
+          "score": 11504,
+          "steps": 601,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2211,
+          "score": 23024,
+          "steps": 1051,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2212,
+          "score": 32900,
+          "steps": 1501,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2213,
+          "score": 32716,
+          "steps": 1443,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2214,
+          "score": 65928,
+          "steps": 2685,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2215,
+          "score": 19752,
+          "steps": 1032,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2216,
+          "score": 77540,
+          "steps": 3112,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2217,
+          "score": 34648,
+          "steps": 1544,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2218,
+          "score": 33108,
+          "steps": 1469,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2219,
+          "score": 8552,
+          "steps": 506,
+          "max_tile": 512
+        },
+        {
+          "seed": 2220,
+          "score": 74148,
+          "steps": 2948,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2221,
+          "score": 17392,
+          "steps": 918,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2222,
+          "score": 16948,
+          "steps": 895,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2223,
+          "score": 60212,
+          "steps": 2477,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2224,
+          "score": 764,
+          "steps": 92,
+          "max_tile": 64
+        },
+        {
+          "seed": 2225,
+          "score": 27100,
+          "steps": 1239,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2226,
+          "score": 42040,
+          "steps": 1869,
+          "max_tile": 2048
+        }
+      ],
+      "best": {
+        "seed": 2181,
+        "score": 120648,
+        "steps": 4323,
+        "max_tile": 8192
+      }
+    },
+    {
+      "label": "download_state",
+      "method": "state",
+      "sha256": "60f9d16f358120d66ef53b862e57f6fe3a7956258876677f7e524b9619ae0ad2",
+      "mean_score": 39251.56,
+      "episodes": [
+        {
+          "seed": 2027,
+          "score": 30296,
+          "steps": 1320,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2028,
+          "score": 43284,
+          "steps": 1941,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2029,
+          "score": 16228,
+          "steps": 857,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2030,
+          "score": 49600,
+          "steps": 1963,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2031,
+          "score": 26344,
+          "steps": 1202,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2032,
+          "score": 35404,
+          "steps": 1629,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2033,
+          "score": 30864,
+          "steps": 1376,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2034,
+          "score": 68008,
+          "steps": 2694,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2035,
+          "score": 60060,
+          "steps": 2450,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2036,
+          "score": 32760,
+          "steps": 1466,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2037,
+          "score": 34888,
+          "steps": 1581,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2038,
+          "score": 52056,
+          "steps": 2101,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2039,
+          "score": 9156,
+          "steps": 556,
+          "max_tile": 512
+        },
+        {
+          "seed": 2040,
+          "score": 32660,
+          "steps": 1459,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2041,
+          "score": 42124,
+          "steps": 1886,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2042,
+          "score": 37152,
+          "steps": 1710,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2043,
+          "score": 42196,
+          "steps": 1903,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2044,
+          "score": 11880,
+          "steps": 622,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2045,
+          "score": 56064,
+          "steps": 2256,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2046,
+          "score": 14156,
+          "steps": 770,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2047,
+          "score": 38996,
+          "steps": 1748,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2048,
+          "score": 26336,
+          "steps": 1204,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2049,
+          "score": 42192,
+          "steps": 1892,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2050,
+          "score": 41932,
+          "steps": 1860,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2051,
+          "score": 30180,
+          "steps": 1332,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2052,
+          "score": 72668,
+          "steps": 2866,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2053,
+          "score": 75992,
+          "steps": 3073,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2054,
+          "score": 26372,
+          "steps": 1208,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2055,
+          "score": 77528,
+          "steps": 3122,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2056,
+          "score": 42332,
+          "steps": 1906,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2057,
+          "score": 34368,
+          "steps": 1516,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2058,
+          "score": 26044,
+          "steps": 1182,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2059,
+          "score": 17700,
+          "steps": 901,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2060,
+          "score": 35796,
+          "steps": 1652,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2061,
+          "score": 40180,
+          "steps": 1804,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2062,
+          "score": 37288,
+          "steps": 1697,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2063,
+          "score": 13876,
+          "steps": 696,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2064,
+          "score": 3940,
+          "steps": 289,
+          "max_tile": 256
+        },
+        {
+          "seed": 2065,
+          "score": 54212,
+          "steps": 2208,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2066,
+          "score": 37052,
+          "steps": 1664,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2067,
+          "score": 48700,
+          "steps": 1923,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2068,
+          "score": 43112,
+          "steps": 1945,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2069,
+          "score": 41952,
+          "steps": 1863,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2070,
+          "score": 35008,
+          "steps": 1569,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2071,
+          "score": 11392,
+          "steps": 588,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2072,
+          "score": 16704,
+          "steps": 859,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2073,
+          "score": 13780,
+          "steps": 735,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2074,
+          "score": 41376,
+          "steps": 1874,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2075,
+          "score": 67028,
+          "steps": 2735,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2076,
+          "score": 43264,
+          "steps": 1935,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2077,
+          "score": 34860,
+          "steps": 1562,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2078,
+          "score": 27924,
+          "steps": 1280,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2079,
+          "score": 66928,
+          "steps": 2700,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2080,
+          "score": 43916,
+          "steps": 2002,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2081,
+          "score": 41868,
+          "steps": 1871,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2082,
+          "score": 37300,
+          "steps": 1729,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2083,
+          "score": 34468,
+          "steps": 1530,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2084,
+          "score": 36852,
+          "steps": 1689,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2085,
+          "score": 42744,
+          "steps": 1894,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2086,
+          "score": 66772,
+          "steps": 2729,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2087,
+          "score": 7464,
+          "steps": 458,
+          "max_tile": 512
+        },
+        {
+          "seed": 2088,
+          "score": 37424,
+          "steps": 1688,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2089,
+          "score": 35060,
+          "steps": 1598,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2090,
+          "score": 20132,
+          "steps": 995,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2091,
+          "score": 3384,
+          "steps": 239,
+          "max_tile": 256
+        },
+        {
+          "seed": 2092,
+          "score": 12544,
+          "steps": 652,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2093,
+          "score": 43764,
+          "steps": 1982,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2094,
+          "score": 32540,
+          "steps": 1430,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2095,
+          "score": 50308,
+          "steps": 2016,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2096,
+          "score": 63164,
+          "steps": 2601,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2097,
+          "score": 26500,
+          "steps": 1220,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2098,
+          "score": 16176,
+          "steps": 848,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2099,
+          "score": 11904,
+          "steps": 673,
+          "max_tile": 512
+        },
+        {
+          "seed": 2100,
+          "score": 43212,
+          "steps": 1939,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2101,
+          "score": 76576,
+          "steps": 3111,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2102,
+          "score": 33044,
+          "steps": 1503,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2103,
+          "score": 39740,
+          "steps": 1818,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2104,
+          "score": 24904,
+          "steps": 1112,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2105,
+          "score": 30216,
+          "steps": 1390,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2106,
+          "score": 83936,
+          "steps": 3384,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2107,
+          "score": 52032,
+          "steps": 2071,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2108,
+          "score": 33540,
+          "steps": 1500,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2109,
+          "score": 13748,
+          "steps": 729,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2110,
+          "score": 26364,
+          "steps": 1191,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2111,
+          "score": 40512,
+          "steps": 1819,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2112,
+          "score": 54828,
+          "steps": 2175,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2113,
+          "score": 73564,
+          "steps": 2915,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2114,
+          "score": 40060,
+          "steps": 1807,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2115,
+          "score": 77332,
+          "steps": 3131,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2116,
+          "score": 26324,
+          "steps": 1198,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2117,
+          "score": 26460,
+          "steps": 1202,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2118,
+          "score": 60104,
+          "steps": 2426,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2119,
+          "score": 39276,
+          "steps": 1733,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2120,
+          "score": 15148,
+          "steps": 760,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2121,
+          "score": 13520,
+          "steps": 719,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2122,
+          "score": 65868,
+          "steps": 2595,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2123,
+          "score": 22152,
+          "steps": 975,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2124,
+          "score": 78816,
+          "steps": 3174,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2125,
+          "score": 33368,
+          "steps": 1532,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2126,
+          "score": 43872,
+          "steps": 2002,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2127,
+          "score": 17164,
+          "steps": 893,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2128,
+          "score": 40564,
+          "steps": 1815,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2129,
+          "score": 44344,
+          "steps": 2035,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2130,
+          "score": 33280,
+          "steps": 1480,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2131,
+          "score": 17104,
+          "steps": 895,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2132,
+          "score": 113156,
+          "steps": 4103,
+          "max_tile": 8192
+        },
+        {
+          "seed": 2133,
+          "score": 39160,
+          "steps": 1718,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2134,
+          "score": 38844,
+          "steps": 1779,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2135,
+          "score": 35108,
+          "steps": 1593,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2136,
+          "score": 32164,
+          "steps": 1476,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2137,
+          "score": 35056,
+          "steps": 1565,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2138,
+          "score": 50224,
+          "steps": 1994,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2139,
+          "score": 43680,
+          "steps": 1960,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2140,
+          "score": 33384,
+          "steps": 1493,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2141,
+          "score": 34676,
+          "steps": 1564,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2142,
+          "score": 19880,
+          "steps": 1029,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2143,
+          "score": 75360,
+          "steps": 3029,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2144,
+          "score": 39788,
+          "steps": 1766,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2145,
+          "score": 50596,
+          "steps": 2025,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2146,
+          "score": 24984,
+          "steps": 1169,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2147,
+          "score": 44384,
+          "steps": 2012,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2148,
+          "score": 31796,
+          "steps": 1433,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2149,
+          "score": 17752,
+          "steps": 905,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2150,
+          "score": 52188,
+          "steps": 2082,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2151,
+          "score": 35036,
+          "steps": 1590,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2152,
+          "score": 48404,
+          "steps": 1893,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2153,
+          "score": 35156,
+          "steps": 1604,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2154,
+          "score": 27880,
+          "steps": 1270,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2155,
+          "score": 4596,
+          "steps": 306,
+          "max_tile": 256
+        },
+        {
+          "seed": 2156,
+          "score": 38256,
+          "steps": 1752,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2157,
+          "score": 34948,
+          "steps": 1597,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2158,
+          "score": 50896,
+          "steps": 2072,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2159,
+          "score": 42516,
+          "steps": 1899,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2160,
+          "score": 43116,
+          "steps": 1931,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2161,
+          "score": 43616,
+          "steps": 1950,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2162,
+          "score": 35672,
+          "steps": 1621,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2163,
+          "score": 66724,
+          "steps": 2728,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2164,
+          "score": 35828,
+          "steps": 1609,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2165,
+          "score": 59088,
+          "steps": 2404,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2166,
+          "score": 16140,
+          "steps": 836,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2167,
+          "score": 7908,
+          "steps": 462,
+          "max_tile": 512
+        },
+        {
+          "seed": 2168,
+          "score": 17184,
+          "steps": 903,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2169,
+          "score": 17328,
+          "steps": 880,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2170,
+          "score": 43892,
+          "steps": 1991,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2171,
+          "score": 14912,
+          "steps": 781,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2172,
+          "score": 53876,
+          "steps": 2189,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2173,
+          "score": 36488,
+          "steps": 1670,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2174,
+          "score": 31964,
+          "steps": 1443,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2175,
+          "score": 16136,
+          "steps": 836,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2176,
+          "score": 68408,
+          "steps": 2703,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2177,
+          "score": 79188,
+          "steps": 3188,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2178,
+          "score": 43628,
+          "steps": 1962,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2179,
+          "score": 52388,
+          "steps": 2027,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2180,
+          "score": 6752,
+          "steps": 409,
+          "max_tile": 512
+        },
+        {
+          "seed": 2181,
+          "score": 19164,
+          "steps": 978,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2182,
+          "score": 35104,
+          "steps": 1570,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2183,
+          "score": 42444,
+          "steps": 1910,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2184,
+          "score": 74432,
+          "steps": 2970,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2185,
+          "score": 17744,
+          "steps": 899,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2186,
+          "score": 75140,
+          "steps": 3025,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2187,
+          "score": 40488,
+          "steps": 1829,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2188,
+          "score": 44452,
+          "steps": 2007,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2189,
+          "score": 12932,
+          "steps": 681,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2190,
+          "score": 38556,
+          "steps": 1777,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2191,
+          "score": 41344,
+          "steps": 1825,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2192,
+          "score": 17808,
+          "steps": 932,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2193,
+          "score": 44620,
+          "steps": 2028,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2194,
+          "score": 38452,
+          "steps": 1757,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2195,
+          "score": 14228,
+          "steps": 736,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2196,
+          "score": 31376,
+          "steps": 1423,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2197,
+          "score": 39416,
+          "steps": 1746,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2198,
+          "score": 74820,
+          "steps": 2965,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2199,
+          "score": 43432,
+          "steps": 1944,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2200,
+          "score": 27952,
+          "steps": 1281,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2201,
+          "score": 8112,
+          "steps": 487,
+          "max_tile": 512
+        },
+        {
+          "seed": 2202,
+          "score": 35776,
+          "steps": 1631,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2203,
+          "score": 27052,
+          "steps": 1253,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2204,
+          "score": 40068,
+          "steps": 1803,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2205,
+          "score": 45060,
+          "steps": 2054,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2206,
+          "score": 18508,
+          "steps": 964,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2207,
+          "score": 69396,
+          "steps": 2753,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2208,
+          "score": 40664,
+          "steps": 1847,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2209,
+          "score": 18596,
+          "steps": 921,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2210,
+          "score": 100392,
+          "steps": 3507,
+          "max_tile": 8192
+        },
+        {
+          "seed": 2211,
+          "score": 16300,
+          "steps": 870,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2212,
+          "score": 24452,
+          "steps": 1132,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2213,
+          "score": 45776,
+          "steps": 1972,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2214,
+          "score": 43608,
+          "steps": 1957,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2215,
+          "score": 43000,
+          "steps": 1909,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2216,
+          "score": 88012,
+          "steps": 3502,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2217,
+          "score": 43380,
+          "steps": 1933,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2218,
+          "score": 57612,
+          "steps": 2319,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2219,
+          "score": 77972,
+          "steps": 3151,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2220,
+          "score": 78860,
+          "steps": 3190,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2221,
+          "score": 70948,
+          "steps": 2821,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2222,
+          "score": 35396,
+          "steps": 1633,
+          "max_tile": 2048
+        },
+        {
+          "seed": 2223,
+          "score": 49820,
+          "steps": 1999,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2224,
+          "score": 16864,
+          "steps": 864,
+          "max_tile": 1024
+        },
+        {
+          "seed": 2225,
+          "score": 69252,
+          "steps": 2749,
+          "max_tile": 4096
+        },
+        {
+          "seed": 2226,
+          "score": 13980,
+          "steps": 742,
+          "max_tile": 1024
+        }
+      ],
+      "best": {
+        "seed": 2132,
+        "score": 113156,
+        "steps": 4103,
+        "max_tile": 8192
+      }
+    }
+  ]
+}
