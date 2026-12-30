@@ -24,3 +24,9 @@ python record_best.py --weights /path/to/best.pth --out recording --episodes 5 -
 ```
 
 請使用新的輸出目錄。選模紀錄、權重 SHA-256 及各局結果見 [錄影結果](../media/lab2_recording_results.json)。
+
+## 直接播放
+
+### Lab 2 — Ms. Pac-Man（7,630 分）
+
+https://github.com/user-attachments/assets/e57759cb-5c99-47be-b5ed-5e9c194159a2

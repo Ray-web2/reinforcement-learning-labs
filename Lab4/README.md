@@ -14,3 +14,9 @@ python main.py --help
 ```
 
 訓練權重、TensorBoard 原始紀錄與其餘影片留在本機。依賴版本與實驗設定請參閱 `report.pdf`；本次整理沒有重新執行訓練。
+
+## 直接播放
+
+### Lab 4 — CarRacing（933.9 分）
+
+https://github.com/user-attachments/assets/12a20a6f-facd-4996-8ebe-54227bdb70c4

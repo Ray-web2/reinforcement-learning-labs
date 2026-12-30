@@ -17,3 +17,9 @@ python src/main.py --mode train --steps 10000000 --logdir runs/enduro
 ```
 
 Atari ROM 需依其授權取得；訓練權重及其餘錄影未包含於 repository。
+
+## 直接播放
+
+### Lab 3 — Enduro（2,345 分）
+
+https://github.com/user-attachments/assets/f9b69bfd-ce51-42cb-b773-c4f0cd8bb3e8

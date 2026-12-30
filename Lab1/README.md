@@ -29,3 +29,9 @@ python render_trace.py evaluation_best_trace.jsonl evaluation.mp4 --method TD-af
 ```
 
 比較 state 策略時，編譯加入 `-DRECORD_STATE` 並使用對應的 state 權重。權重 SHA-256 記錄在 [選模結果](../media/lab1_model_comparison.json)。
+
+## 直接播放
+
+### Lab 1 — 2048（120,648 分）
+
+https://github.com/user-attachments/assets/f72c2f23-81f4-44af-877f-70a79a9cb258

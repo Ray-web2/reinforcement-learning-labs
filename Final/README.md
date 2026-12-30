@@ -49,3 +49,13 @@ python client_demo.py --track circle --url http://SERVER_IP:PORT
 每一場使用當次提供的連線資訊。原有 PowerShell 與排程腳本保留本機 WSL Python 路徑；換電腦時請調整路徑，或直接使用以上 Python 指令。
 
 `audit_*`、`diagnose_*`、錄影與報告建置工具中可能引用未收錄的歷史訓練輸出，屬研究備份，不保證在乾淨 checkout 中直接執行。所有既有程式保留原始邏輯，本次整理未重跑模型評估。
+
+## 直接播放
+
+### Final — Circle（1.5370）
+
+https://github.com/user-attachments/assets/230d4381-c3ca-416c-82bc-ad8757edf900
+
+### Final — Austria（3.1718）
+
+https://github.com/user-attachments/assets/01cc6809-4e3f-429e-926b-97241c72b6a1
