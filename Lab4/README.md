@@ -1,22 +1,27 @@
-# Lab 4 — CarRacing / TD3
+# Lab 4 — CarRacing
 
-遊戲是 **CarRacing**，需要控制方向、油門與煞車，在隨機賽道上行駛。使用 TD3 的雙 Q 網路、延遲策略更新與目標動作平滑學習連續控制。
+用 TD3 學習連續動作，控制方向、油門和煞車，在隨機賽道上開車。實作了雙 Q 網路、延遲策略更新和目標動作平滑。
 
-最高分單場錄影：**933.9 分**，[觀看影片](../media/lab4_carracing_933_9.mp4)。
+## 跑起來的樣子
 
-本目錄保存繳交版本程式與報告。`src/td3_agent_CarRacing.py` 實作 TD3，`src/models/CarRacing_model.py` 定義網路，`src/environment_wrapper/CarRacingEnv.py` 負責環境包裝。
+這局 **933.9 分**。
 
-請使用相容的 Python、PyTorch、Gym/Box2D、OpenCV、TensorBoard 環境；入口及可用參數：
+https://github.com/user-attachments/assets/12a20a6f-facd-4996-8ebe-54227bdb70c4
+
+## 程式在哪
+
+- `src/td3_agent_CarRacing.py`：TD3。
+- `src/models/CarRacing_model.py`：神經網路。
+- `src/environment_wrapper/CarRacingEnv.py`：環境處理。
+- `report.pdf`：作業報告。
+
+## 怎麼跑
+
+準備 PyTorch、Gym/Box2D、OpenCV 和 TensorBoard，再查看執行參數：
 
 ```bash
 cd src
 python main.py --help
 ```
 
-訓練權重、TensorBoard 原始紀錄與其餘影片留在本機。依賴版本與實驗設定請參閱 `report.pdf`；本次整理沒有重新執行訓練。
-
-## 直接播放
-
-### Lab 4 — CarRacing（933.9 分）
-
-https://github.com/user-attachments/assets/12a20a6f-facd-4996-8ebe-54227bdb70c4
+詳細設定在報告裡，訓練權重沒有放上來。
